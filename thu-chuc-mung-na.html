@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF‑8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thư chúc mừng Na Lùn của béu</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #fff0f5;
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    .container {
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .open-button, .end-button {
+      font-size: 20px;
+      padding: 15px 30px;
+      background: #ff69b4;
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+      margin-top: 30px;
+    }
+
+    .open-button:hover, .end-button:hover {
+      background: #ff85a1;
+    }
+
+    .card {
+      max-width: 700px;
+      margin: 30px auto;
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+      border: 2px dashed #ffb6c1;
+      position: relative;
+      opacity: 0;
+      transition: opacity 1s ease;
+    }
+
+    .card.show {
+      opacity: 1;
+    }
+
+    h1 {
+      text-align: center;
+      color: #d63384;
+      font-size: 2em;
+      margin-bottom: 10px;
+    }
+
+    .heart-banner {
+      text-align: center;
+      font-size: 2.5em;
+      margin: 20px 0;
+      color: #ff69b4;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); opacity: 0.8; }
+      50% { transform: scale(1.2); opacity: 1; }
+      100% { transform: scale(1); opacity: 0.8; }
+    }
+
+    .message {
+      font-size: 1.1em;
+      white-space: pre-wrap;
+      text-align: left;
+    }
+
+    .footer {
+      margin-top: 30px;
+      font-style: italic;
+      text-align: right;
+      color: #a0522d;
+    }
+
+    .signature {
+      font-weight: bold;
+      color: #c71585;
+    }
+
+    .floating-heart {
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      background: red;
+      left: 50%;
+      top: 100%;
+      animation: floatUp 6s linear;
+      opacity: 0.7;
+      transform: rotate(45deg);
+      z-index: 1000;
+    }
+
+    .floating-heart::before,
+    .floating-heart::after {
+      content: "";
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      background: red;
+      border-radius: 50%;
+    }
+
+    .floating-heart::before {
+      top: -10px;
+      left: 0;
+    }
+
+    .floating-heart::after {
+      left: -10px;
+      top: 0;
+    }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(0) scale(1) rotate(45deg);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-120vh) scale(1.5) rotate(45deg);
+        opacity: 0;
+      }
+    }
+
+    .card-container {
+      display: none;
+    }
+
+    .end-surprise {
+      display: none;
+      position: fixed;
+      top: 40%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: #fff0f8;
+      padding: 40px 30px;
+      border-radius: 20px;
+      box-shadow: 0 0 30px rgba(255, 105, 180, 0.4);
+      font-size: 24px;
+      color: #d63384;
+      text-align: center;
+      z-index: 2000;
+      animation: popUp 1s ease;
+    }
+
+    @keyframes popUp {
+      0% {
+        transform: translate(-50%, -50%) scale(0.5);
+        opacity: 0;
+      }
+      100% {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 1;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <button class="open-button" id="openBtn">Nhấp để mở thư 💌</button>
+  </div>
+
+  <div class="card-container">
+    <div class="card" id="card">
+      <h1>GỬI ĐẾN NA LÙN ĐÁNG YÊU CỦA BÉU 🌸</h1>
+      <div class="heart-banner">💖💞💗</div>
+      <div class="message">
+Chào Na Lùn của béu,
+
+Hôm nay không phải một ngày bình thường đâu, bởi vì hôm nay là ngày mà béu muốn gửi đến Na Lùn những lời chúc ngọt ngào nhất, dễ thương nhất và đầy ắp yêu thương nhất.
+
+Na Lùn ơi, cảm ơn vì luôn là một ánh nắng nhỏ nhưng ấm áp, len lỏi vào thế giới của béu bằng nụ cười, sự dịu dàng và những điều kỳ diệu giản dị. Béu chúc Na Lùn luôn luôn khỏe mạnh, vui vẻ và rạng rỡ như chính cái cách mà Na làm sáng bừng cả ngày của béu. Mong rằng những ước mơ của Na, dù nhỏ xíu hay to bự, đều sẽ thành hiện thực ✨.
+
+Và nhớ nè, dù ở đâu, làm gì, thì Na Lùn vẫn luôn có béu ở bên (dù là qua những lời nhắn nhủ đáng yêu như thế này 😊). Cùng nhau tạo thêm thật nhiều kỷ niệm thiệt đẹp nữa nha!
+      </div>
+      <div class="heart-banner">💓💘💝</div>
+      <div class="footer">
+        Thương nhiều không đếm xuể,<br/>
+        <span class="signature">– béu của Na Lùn 💕</span>
+      </div>
+      <div style="text-align:center;">
+        <button class="end-button" id="endBtn">Ấn vào đây để kết thúc 🎁</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hiệu ứng bất ngờ -->
+  <div class="end-surprise" id="surpriseText">
+    Béu thương Na Lùn nhiềuuuuu lắmmmmmm 💘💘💘
+  </div>
+
+  <script>
+    const openBtn = document.getElementById('openBtn');
+    const cardContainer = document.querySelector('.card-container');
+    const card = document.getElementById('card');
+    const endBtn = document.getElementById('endBtn');
+    const surpriseText = document.getElementById('surpriseText');
+
+    openBtn.addEventListener('click', () => {
+      cardContainer.style.display = 'block';
+      setTimeout(() => card.classList.add('show'), 100);
+      createHeartsEffect(20);
+    });
+
+    endBtn.addEventListener('click', () => {
+      surpriseText.style.display = 'block';
+      createHeartsEffect(80);
+    });
+
+    function createHeartsEffect(count = 20) {
+      for (let i = 0; i < count; i++) {
+        const heart = document.createElement('div');
+        heart.classList.add('floating-heart');
+        heart.style.left = Math.random() * 100 + 'vw';
+        heart.style.animationDuration = (4 + Math.random() * 2) + 's';
+        heart.style.background = ['#ff4d6d', '#ff6699', '#ff85a1'][Math.floor(Math.random() * 3)];
+        document.body.appendChild(heart);
+
+        setTimeout(() => heart.remove(), 8000);
+      }
+    }
+  </script>
+
+</body>
+</html>
